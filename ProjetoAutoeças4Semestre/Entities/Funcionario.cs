@@ -8,51 +8,27 @@ using System.Windows.Forms;
 
 namespace ProjetoAutoeças4Semestre
 {
-    internal class CadastroFuncionario
+    internal class Funcionario
     {
-        private String nome;
-        private String email;
-        private String cpf;
-        private String senha;
+       
+        private string nome { get; set; }
+        private string email { get; set; }
+        private string cpf { get; set; }
+        private string senha {  get; set; }
 
-
-        public CadastroFuncionario(String email, String senha)
+        public Funcionario(String email, String senha)
         {  
             this.email = email;
             this.senha = senha;
         }
 
-        public CadastroFuncionario(String nome, String email, String cpf, String senha)
+        public Funcionario(string nome, string email, string cpf, string senha)
         {
             this.nome = nome;
             this.email = email;
             this.cpf = cpf;
             this.senha = senha;
         }
-
-        public String Nome
-        {
-            get { return nome; }
-            set { nome  = value; }
-        }
-
-        public String Email
-        {
-            get { return email; }
-            set { email = value; }
-        }
-        public String Cpf
-        {
-            get { return cpf; }
-            set { cpf = value; }
-        }
-
-        public String Senha
-        {
-            get { return senha; }
-            set { senha = value; }
-        }
-
 
         public bool cadastrarNovoFuncionario()
         {
@@ -62,7 +38,7 @@ namespace ProjetoAutoeças4Semestre
                 mySqlConnect.Open();
 
                 String insert = $"Insert Into funcionario (nome,email,cpf,senha) " +
-                    $"values ('{Nome}','{Email}','{Cpf}','{Senha}')";
+                    $"values ('{nome}','{email}','{cpf}','{senha}')";
 
                 MySqlCommand mySqlCommand = mySqlConnect.CreateCommand();
                 mySqlCommand.CommandText = insert;
@@ -89,8 +65,8 @@ namespace ProjetoAutoeças4Semestre
 
                     using (MySqlCommand cmd = new MySqlCommand(sql, mySqlConnect))
                     {
-                        cmd.Parameters.AddWithValue("@Email", this.Email);
-                        cmd.Parameters.AddWithValue("@Senha", this.Senha);
+                        cmd.Parameters.AddWithValue("@Email", this.email);
+                        cmd.Parameters.AddWithValue("@Senha", this.senha);
 
                         using (MySqlDataReader reader = cmd.ExecuteReader())
                         {

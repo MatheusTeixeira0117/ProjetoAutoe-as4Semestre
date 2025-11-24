@@ -29,11 +29,10 @@ namespace ProjetoAutoeças4Semestre
 
         private void BtnCadastrarFuncionario_Click(object sender, EventArgs e)
         {
-
-             CadastroFuncionario CadFuncionario = new CadastroFuncionario(TxtNome.Text, TxtEmail.Text, TxtCpf.Text, TxtSenha.Text);
-
             try
             {
+                Funcionario CadFuncionario = new Funcionario(TxtNome.Text, TxtEmail.Text, TxtCpf.Text, TxtSenha.Text);
+
                 if (!TxtNome.Text.Equals("") && !TxtEmail.Text.Equals("") && !TxtCpf.Text.Equals("") && !TxtSenha.Text.Equals("")) 
                 {
 
@@ -63,8 +62,13 @@ namespace ProjetoAutoeças4Semestre
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Algo deu errado" + ex.Message);
+                MessageBox.Show("Favor Preencher os campos Corretamente " + ex.Message);
             }
+        }
+
+        private void TxtNome_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

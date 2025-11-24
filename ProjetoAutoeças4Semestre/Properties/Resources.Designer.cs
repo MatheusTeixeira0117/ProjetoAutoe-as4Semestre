@@ -183,6 +183,16 @@ namespace ProjetoAutoeças4Semestre.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap dreamina_2025_11_21_4212_Remova_todos_os_elementos_da_imagem__dei___ {
+            get {
+                object obj = ResourceManager.GetObject("dreamina-2025-11-21-4212-Remova todos os elementos da imagem, dei...", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap gradient4 {
             get {
                 object obj = ResourceManager.GetObject("gradient4", resourceCulture);

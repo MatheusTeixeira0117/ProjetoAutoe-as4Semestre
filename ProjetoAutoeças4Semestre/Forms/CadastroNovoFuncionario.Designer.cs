@@ -78,6 +78,7 @@
             this.TxtNome.Name = "TxtNome";
             this.TxtNome.Size = new System.Drawing.Size(289, 20);
             this.TxtNome.TabIndex = 15;
+            this.TxtNome.TextChanged += new System.EventHandler(this.TxtNome_TextChanged);
             // 
             // LblSenha
             // 

@@ -43,7 +43,7 @@ namespace ProjetoAutoeças4Semestre
                     string senha = TxtLoginSenha.Text.Trim();
 
                     // Objeto de login
-                    CadastroFuncionario loginFuncionario = new CadastroFuncionario(email, senha);
+                    Funcionario loginFuncionario = new Funcionario(email, senha);
 
                     bool loginOk = loginFuncionario.loginFuncionario();
 

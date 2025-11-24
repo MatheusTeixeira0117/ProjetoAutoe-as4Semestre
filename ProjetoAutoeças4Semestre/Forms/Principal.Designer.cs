@@ -265,7 +265,7 @@
             // 
             // panelDesktopPane
             // 
-            this.panelDesktopPane.BackgroundImage = global::ProjetoAutoeças4Semestre.Properties.Resources.imgLogin;
+            this.panelDesktopPane.BackgroundImage = global::ProjetoAutoeças4Semestre.Properties.Resources.dreamina_2025_11_21_4212_Remova_todos_os_elementos_da_imagem__dei___;
             this.panelDesktopPane.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.panelDesktopPane.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelDesktopPane.Location = new System.Drawing.Point(220, 130);

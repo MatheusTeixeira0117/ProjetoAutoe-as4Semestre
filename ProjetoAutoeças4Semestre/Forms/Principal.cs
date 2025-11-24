@@ -25,15 +25,15 @@ namespace ProjetoAutoeças4Semestre
 
         private void CentralizarLabel()
         {
-            // Ajusta a label ao tamanho do texto
+           
             lblNameFunction.AutoSize = true;
             lblNameFunction.Refresh();
 
-            // Posição horizontal e vertical central
+           
             int x = (836 - lblNameFunction.Width) / 2;
             int y = (130 - lblNameFunction.Height) / 2;
 
-            // Garante que a posição nunca seja negativa
+            
             lblNameFunction.Left = Math.Max(0, x);
             lblNameFunction.Top = Math.Max(0, y);
         }
@@ -92,6 +92,7 @@ namespace ProjetoAutoeças4Semestre
 
         private void btnNovoPedido_Click_1(object sender, EventArgs e)
         {
+            OpenChildForm(new Forms.FormPedido(), sender);
             lblNameFunction.Text = "Novo Pedido";
             lblNameFunction.AutoSize = true;
             CentralizarLabel();

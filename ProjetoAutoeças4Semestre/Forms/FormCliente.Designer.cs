@@ -28,29 +28,18 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.BtnCadastrarFuncionario = new System.Windows.Forms.Button();
             this.TxtNome = new System.Windows.Forms.TextBox();
             this.LblTelefone = new System.Windows.Forms.Label();
             this.LblCpf = new System.Windows.Forms.Label();
             this.LblEmail = new System.Windows.Forms.Label();
             this.LblNome = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.textBox4 = new System.Windows.Forms.TextBox();
+            this.TxtEmail = new System.Windows.Forms.TextBox();
+            this.TxtCpf = new System.Windows.Forms.TextBox();
+            this.TxtTelefone = new System.Windows.Forms.TextBox();
+            this.TxtLogradouro = new System.Windows.Forms.TextBox();
+            this.BtnCadastrar = new System.Windows.Forms.Button();
             this.SuspendLayout();
-            // 
-            // BtnCadastrarFuncionario
-            // 
-            this.BtnCadastrarFuncionario.BackColor = System.Drawing.Color.DarkGray;
-            this.BtnCadastrarFuncionario.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.BtnCadastrarFuncionario.Location = new System.Drawing.Point(618, 198);
-            this.BtnCadastrarFuncionario.Name = "BtnCadastrarFuncionario";
-            this.BtnCadastrarFuncionario.Size = new System.Drawing.Size(170, 50);
-            this.BtnCadastrarFuncionario.TabIndex = 19;
-            this.BtnCadastrarFuncionario.Text = "Cadastrar";
-            this.BtnCadastrarFuncionario.UseVisualStyleBackColor = false;
             // 
             // TxtNome
             // 
@@ -78,9 +67,9 @@
             this.LblCpf.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LblCpf.Location = new System.Drawing.Point(41, 198);
             this.LblCpf.Name = "LblCpf";
-            this.LblCpf.Size = new System.Drawing.Size(58, 37);
+            this.LblCpf.Size = new System.Drawing.Size(62, 37);
             this.LblCpf.TabIndex = 13;
-            this.LblCpf.Text = "Cpf";
+            this.LblCpf.Text = "CPF";
             // 
             // LblEmail
             // 
@@ -115,37 +104,49 @@
             this.label1.TabIndex = 20;
             this.label1.Text = "Logradouro";
             // 
-            // textBox1
+            // TxtEmail
             // 
-            this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(46, 148);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(500, 30);
-            this.textBox1.TabIndex = 21;
+            this.TxtEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.TxtEmail.Location = new System.Drawing.Point(46, 148);
+            this.TxtEmail.Name = "TxtEmail";
+            this.TxtEmail.Size = new System.Drawing.Size(500, 30);
+            this.TxtEmail.TabIndex = 21;
             // 
-            // textBox2
+            // TxtCpf
             // 
-            this.textBox2.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox2.Location = new System.Drawing.Point(44, 238);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(502, 30);
-            this.textBox2.TabIndex = 22;
+            this.TxtCpf.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.TxtCpf.Location = new System.Drawing.Point(44, 238);
+            this.TxtCpf.Name = "TxtCpf";
+            this.TxtCpf.Size = new System.Drawing.Size(502, 30);
+            this.TxtCpf.TabIndex = 22;
             // 
-            // textBox3
+            // TxtTelefone
             // 
-            this.textBox3.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox3.Location = new System.Drawing.Point(44, 311);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(502, 30);
-            this.textBox3.TabIndex = 23;
+            this.TxtTelefone.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.TxtTelefone.Location = new System.Drawing.Point(44, 311);
+            this.TxtTelefone.Name = "TxtTelefone";
+            this.TxtTelefone.Size = new System.Drawing.Size(502, 30);
+            this.TxtTelefone.TabIndex = 23;
             // 
-            // textBox4
+            // TxtLogradouro
             // 
-            this.textBox4.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox4.Location = new System.Drawing.Point(44, 384);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(502, 30);
-            this.textBox4.TabIndex = 24;
+            this.TxtLogradouro.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.TxtLogradouro.Location = new System.Drawing.Point(44, 384);
+            this.TxtLogradouro.Name = "TxtLogradouro";
+            this.TxtLogradouro.Size = new System.Drawing.Size(502, 30);
+            this.TxtLogradouro.TabIndex = 24;
+            // 
+            // BtnCadastrar
+            // 
+            this.BtnCadastrar.BackColor = System.Drawing.Color.DarkGray;
+            this.BtnCadastrar.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.BtnCadastrar.Location = new System.Drawing.Point(591, 207);
+            this.BtnCadastrar.Name = "BtnCadastrar";
+            this.BtnCadastrar.Size = new System.Drawing.Size(170, 50);
+            this.BtnCadastrar.TabIndex = 25;
+            this.BtnCadastrar.Text = "Cadastrar";
+            this.BtnCadastrar.UseVisualStyleBackColor = false;
+            this.BtnCadastrar.Click += new System.EventHandler(this.BtnCadastrar_Click);
             // 
             // FormCliente
             // 
@@ -154,12 +155,12 @@
             this.BackgroundImage = global::ProjetoAutoeças4Semestre.Properties.Resources.gradient4;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.textBox4);
-            this.Controls.Add(this.textBox3);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.BtnCadastrar);
+            this.Controls.Add(this.TxtLogradouro);
+            this.Controls.Add(this.TxtTelefone);
+            this.Controls.Add(this.TxtCpf);
+            this.Controls.Add(this.TxtEmail);
             this.Controls.Add(this.label1);
-            this.Controls.Add(this.BtnCadastrarFuncionario);
             this.Controls.Add(this.TxtNome);
             this.Controls.Add(this.LblTelefone);
             this.Controls.Add(this.LblCpf);
@@ -174,17 +175,16 @@
         }
 
         #endregion
-
-        private System.Windows.Forms.Button BtnCadastrarFuncionario;
         private System.Windows.Forms.TextBox TxtNome;
         private System.Windows.Forms.Label LblTelefone;
         private System.Windows.Forms.Label LblCpf;
         private System.Windows.Forms.Label LblEmail;
         private System.Windows.Forms.Label LblNome;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.TextBox textBox4;
+        private System.Windows.Forms.TextBox TxtEmail;
+        private System.Windows.Forms.TextBox TxtCpf;
+        private System.Windows.Forms.TextBox TxtTelefone;
+        private System.Windows.Forms.TextBox TxtLogradouro;
+        private System.Windows.Forms.Button BtnCadastrar;
     }
 }

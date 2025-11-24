@@ -98,19 +98,28 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="CadastroFuncionario.cs" />
-    <Compile Include="CadastroNovoFuncionario.cs">
+    <Compile Include="Entities\Cliente.cs" />
+    <Compile Include="Entities\Funcionario.cs" />
+    <Compile Include="Entities\Pedido.cs" />
+    <Compile Include="Entities\Produto.cs" />
+    <Compile Include="Forms\CadastroNovoFuncionario.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="CadastroNovoFuncionario.Designer.cs">
+    <Compile Include="Forms\CadastroNovoFuncionario.Designer.cs">
       <DependentUpon>CadastroNovoFuncionario.cs</DependentUpon>
     </Compile>
-    <Compile Include="ConecxaoBanco.cs" />
+    <Compile Include="Database\ConecxaoBanco.cs" />
     <Compile Include="Forms\FormCliente.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\FormCliente.Designer.cs">
       <DependentUpon>FormCliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FormPedido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FormPedido.Designer.cs">
+      <DependentUpon>FormPedido.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\FormProcuraCliente.cs">
       <SubType>Form</SubType>
@@ -136,25 +145,28 @@
     <Compile Include="Forms\FormProduto.Designer.cs">
       <DependentUpon>FormProduto.cs</DependentUpon>
     </Compile>
-    <Compile Include="Login.cs">
+    <Compile Include="Forms\Login.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Login.Designer.cs">
+    <Compile Include="Forms\Login.Designer.cs">
       <DependentUpon>Login.cs</DependentUpon>
     </Compile>
-    <Compile Include="Principal.cs">
+    <Compile Include="Forms\Principal.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Principal.Designer.cs">
+    <Compile Include="Forms\Principal.Designer.cs">
       <DependentUpon>Principal.cs</DependentUpon>
     </Compile>
-    <Compile Include="Program.cs" />
+    <Compile Include="Forms\Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="CadastroNovoFuncionario.resx">
+    <EmbeddedResource Include="Forms\CadastroNovoFuncionario.resx">
       <DependentUpon>CadastroNovoFuncionario.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\FormCliente.resx">
       <DependentUpon>FormCliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FormPedido.resx">
+      <DependentUpon>FormPedido.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\FormProcuraCliente.resx">
       <DependentUpon>FormProcuraCliente.cs</DependentUpon>
@@ -168,10 +180,10 @@
     <EmbeddedResource Include="Forms\FormProduto.resx">
       <DependentUpon>FormProduto.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Login.resx">
+    <EmbeddedResource Include="Forms\Login.resx">
       <DependentUpon>Login.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Principal.resx">
+    <EmbeddedResource Include="Forms\Principal.resx">
       <DependentUpon>Principal.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
@@ -265,6 +277,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\procura-de-emprego.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dreamina-2025-11-21-4212-Remova todos os elementos da imagem, dei....jpeg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

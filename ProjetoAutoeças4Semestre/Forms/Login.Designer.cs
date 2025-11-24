@@ -42,11 +42,12 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.BackgroundImage = global::ProjetoAutoeças4Semestre.Properties.Resources.imgLogin;
+            this.pictureBox1.BackgroundImage = global::ProjetoAutoeças4Semestre.Properties.Resources.dreamina_2025_11_21_4212_Remova_todos_os_elementos_da_imagem__dei___;
             this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox1.Location = new System.Drawing.Point(364, 0);
+            this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Right;
+            this.pictureBox1.Location = new System.Drawing.Point(370, 0);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(480, 528);
+            this.pictureBox1.Size = new System.Drawing.Size(565, 527);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
@@ -139,7 +140,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::ProjetoAutoeças4Semestre.Properties.Resources.gradient4;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(841, 527);
+            this.ClientSize = new System.Drawing.Size(935, 527);
             this.Controls.Add(this.linkNovoFuncionario);
             this.Controls.Add(this.BtnEntrar);
             this.Controls.Add(this.TxtLoginSenha);
