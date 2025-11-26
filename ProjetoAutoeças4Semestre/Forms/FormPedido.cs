@@ -55,9 +55,17 @@ namespace ProjetoAutoeças4Semestre.Forms
                                 decimal preco = reader.IsDBNull(reader.GetOrdinal("preco")) ? 0 : reader.GetDecimal("preco");
                                 int estoque = reader.IsDBNull(reader.GetOrdinal("quantidadeEmEstoque")) ? 0 : reader.GetInt32("quantidadeEmEstoque");
 
-                                string item = estoque > 0
-                                    ? $"{produtoId} - {nome} - R$ {preco:F2}"
-                                    : $"{produtoId} - {nome} - Indisponível no estoque";
+                                string item;
+
+                                if (estoque > 0)
+                                {
+                                   item = $"{produtoId} - {nome} - R$ {preco:F2}";
+                                }
+                                else
+                                {
+                                    item =  $"{produtoId} - {nome} - Indisponível no estoque";
+                                }                                    
+                                 
 
                                 
                                 lbItens.Items.Add(item);
@@ -87,7 +95,7 @@ namespace ProjetoAutoeças4Semestre.Forms
 
             if (string.IsNullOrWhiteSpace(TxtPesquisar1.Text))
             {
-                MessageBox.Show("Preencha o CPF corretamente!");
+                MessageBox.Show("Preencha o id corretamente!");
                 return;
             }
 
@@ -124,7 +132,7 @@ namespace ProjetoAutoeças4Semestre.Forms
 
         private void btnFinalizar_Click(object sender, EventArgs e)
         {
-            // 1️⃣ Verificações básicas
+          
             if (string.IsNullOrWhiteSpace(TxtPesquisar1.Text))
             {
                 MessageBox.Show("Selecione um cliente!");
@@ -150,7 +158,6 @@ namespace ProjetoAutoeças4Semestre.Forms
                 {
                     con.Open();
 
-                    // 2️⃣ Inserir pedido
                     decimal valorTotal = decimal.Parse(LblValor.Text.Replace("R$", "").Trim());
                     string sqlPedido = "INSERT INTO Pedido (clienteId, dataHora, valorTotal) VALUES (@clienteId, @dataHora, @valorTotal); SELECT LAST_INSERT_ID();";
                     int pedidoId;
@@ -164,9 +171,8 @@ namespace ProjetoAutoeças4Semestre.Forms
                         pedidoId = Convert.ToInt32(cmd.ExecuteScalar());
                     }
 
-                    // 3️⃣ Agrupar produtos iguais
                     var produtosAgrupados = lbItens.Items.Cast<string>()
-                        .Select(item => item.Split('-')[0].Trim()) // pega produtoId
+                        .Select(item => item.Split('-')[0].Trim()) 
                         .GroupBy(id => id)
                         .Select(g => new
                         {
@@ -175,7 +181,6 @@ namespace ProjetoAutoeças4Semestre.Forms
                         })
                         .ToList();
 
-                    // 4️⃣ Inserir produtos no Pedido_Produto
                     foreach (var item in produtosAgrupados)
                     {
                         string sqlProduto = "INSERT INTO Pedido_Produto (pedidoId, produtoId, quantidade) VALUES (@pedidoId, @produtoId, @quantidade)";

@@ -35,33 +35,33 @@ namespace ProjetoAutoeças4Semestre
         {
             try
             {
-                // Validação básica
+                
                 if (!string.IsNullOrWhiteSpace(TxtLoginEmail.Text) &&
                     !string.IsNullOrWhiteSpace(TxtLoginSenha.Text))
                 {
                     string email = TxtLoginEmail.Text.Trim();
                     string senha = TxtLoginSenha.Text.Trim();
 
-                    // Objeto de login
+                    
                     Funcionario loginFuncionario = new Funcionario(email, senha);
 
                     bool loginOk = loginFuncionario.loginFuncionario();
 
                     if (loginOk)
                     {
-                        // Garantir que o cursor não fique preso como carregando
+                        
                         Application.UseWaitCursor = false;
                         this.UseWaitCursor = false;
                         Cursor.Current = Cursors.Default;
 
-                        // Abre a tela principal
+                       
                         FPrincipal principal = new FPrincipal();
                         principal.Show();
 
-                        // Oculta a tela de login
+                        
                         this.Hide();
 
-                        // Fecha o app quando a principal fechar
+                        
                         principal.FormClosed += (s, args) => this.Close();
                     }
                     else

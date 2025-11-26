@@ -28,30 +28,12 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.button3 = new System.Windows.Forms.Button();
             this.button2 = new System.Windows.Forms.Button();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
             this.BtnProcurar = new System.Windows.Forms.Button();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.TxtPesquisa = new System.Windows.Forms.TextBox();
             this.lblNomeDoProduto = new System.Windows.Forms.Label();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            this.LbPedido = new System.Windows.Forms.ListBox();
             this.SuspendLayout();
-            // 
-            // button3
-            // 
-            this.button3.BackColor = System.Drawing.Color.DarkGray;
-            this.button3.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.button3.FlatAppearance.BorderColor = System.Drawing.Color.Gray;
-            this.button3.FlatAppearance.BorderSize = 0;
-            this.button3.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.button3.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Silver;
-            this.button3.Font = new System.Drawing.Font("Bahnschrift SemiBold", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button3.Location = new System.Drawing.Point(30, 104);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(114, 45);
-            this.button3.TabIndex = 23;
-            this.button3.Text = "Editar";
-            this.button3.UseVisualStyleBackColor = false;
             // 
             // button2
             // 
@@ -62,20 +44,12 @@
             this.button2.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.button2.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Silver;
             this.button2.Font = new System.Drawing.Font("Bahnschrift SemiBold", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button2.Location = new System.Drawing.Point(164, 104);
+            this.button2.Location = new System.Drawing.Point(12, 109);
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(114, 45);
             this.button2.TabIndex = 22;
             this.button2.Text = "Excluir";
             this.button2.UseVisualStyleBackColor = false;
-            // 
-            // dataGridView1
-            // 
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(30, 155);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(747, 275);
-            this.dataGridView1.TabIndex = 21;
             // 
             // BtnProcurar
             // 
@@ -92,14 +66,15 @@
             this.BtnProcurar.TabIndex = 20;
             this.BtnProcurar.Text = "Procurar";
             this.BtnProcurar.UseVisualStyleBackColor = false;
+            this.BtnProcurar.Click += new System.EventHandler(this.BtnProcurar_Click);
             // 
-            // textBox1
+            // TxtPesquisa
             // 
-            this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(30, 54);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(323, 30);
-            this.textBox1.TabIndex = 19;
+            this.TxtPesquisa.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.TxtPesquisa.Location = new System.Drawing.Point(30, 54);
+            this.TxtPesquisa.Name = "TxtPesquisa";
+            this.TxtPesquisa.Size = new System.Drawing.Size(323, 30);
+            this.TxtPesquisa.TabIndex = 19;
             // 
             // lblNomeDoProduto
             // 
@@ -112,35 +87,42 @@
             this.lblNomeDoProduto.TabIndex = 18;
             this.lblNomeDoProduto.Text = "Código do pedido";
             // 
-            // FormProcuraPedido1
+            // LbPedido
+            // 
+            this.LbPedido.BackColor = System.Drawing.Color.DarkGray;
+            this.LbPedido.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.LbPedido.FormattingEnabled = true;
+            this.LbPedido.ItemHeight = 25;
+            this.LbPedido.Location = new System.Drawing.Point(6, 169);
+            this.LbPedido.Name = "LbPedido";
+            this.LbPedido.Size = new System.Drawing.Size(782, 254);
+            this.LbPedido.TabIndex = 24;
+            // 
+            // FormProcuraPedido
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::ProjetoAutoeças4Semestre.Properties.Resources.gradient4;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.button3);
+            this.Controls.Add(this.LbPedido);
             this.Controls.Add(this.button2);
-            this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.BtnProcurar);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.TxtPesquisa);
             this.Controls.Add(this.lblNomeDoProduto);
             this.DoubleBuffered = true;
-            this.Name = "FormProcuraPedido1";
+            this.Name = "FormProcuraPedido";
             this.Text = "FormProcuraPedido1";
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
         }
 
         #endregion
-
-        private System.Windows.Forms.Button button3;
         private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.DataGridView dataGridView1;
         private System.Windows.Forms.Button BtnProcurar;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox TxtPesquisa;
         private System.Windows.Forms.Label lblNomeDoProduto;
+        private System.Windows.Forms.ListBox LbPedido;
     }
 }

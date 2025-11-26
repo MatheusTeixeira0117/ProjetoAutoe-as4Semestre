@@ -70,7 +70,7 @@ namespace ProjetoAutoeças4Semestre
 
                         using (MySqlDataReader reader = cmd.ExecuteReader())
                         {
-                            return reader.Read(); // true se encontrou
+                            return reader.Read();
                         }
                     }
                 }
